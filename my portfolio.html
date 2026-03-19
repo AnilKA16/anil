@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anil's  introduction</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+       header {
+  background: linear-gradient(to right, darkblue, blue);
+  color: white;
+  padding: 20px;
+}
+
+        nav a {
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: white;
+  color: darkblue;
+}
+        
+    
+        section {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 80%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+   text-align: center;
+}
+section:hover {
+  transform: translateY(-5px);
+}
+img {
+  width: 150px;
+  border-radius: 50%;
+  border: 4px solid darkblue;
+}
+#projects div {
+  background-color: #f5f5f5;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+        ul {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background-color: blanchedalmond;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: rgb(138, 138, 243);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: blue;
+}
+@media (max-width: 600px) {
+  section {
+    width: 95%;
+  }
+}
+
+        footer {
+            text-align: center;
+            margin: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            ul {
+                flex-direction: column;
+            }
+
+            img {
+                width: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ANIL KUMAR N</h1>
+    <p>I am Anil Kumar. I want to become a software developer.</p>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Anil Kumar, a passionate frontend developer learning step by step.
+        I enjoy building websites and improving my coding skills daily.
+    </p>
+</section>
+
+<section>
+    <h2>My Image</h2>
+    <img src="anilformal.jpg" alt="Anil Photo">
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+        <li>Programming</li>
+        <li>Gaming</li>
+        <li>Writing</li>
+        <li>Learning</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+   <div>
+  <h3>Portfolio Website</h3>
+  <p>Built using HTML, CSS, and JavaScript.</p>
+</div>
+
+<div>
+  <h3>Responsive Web Page</h3>
+  <p>Designed a mobile-friendly layout using Flexbox.</p>
+</div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form onsubmit="handleSubmit(event)">
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter your number">
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        
+        <label>Mobile No.:</label>
+        <input type="tel" placeholder="Enter your mobile number">
+
+        <label>Message:</label>
+        <textarea placeholder="Enter your message"></textarea>
+
+        <button onclick="showMessage()">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Anil | Learning Frontend Development</p>
+</footer>
+<script>
+function showMessage() {
+  alert("Form submitted successfully!");
+}
+function showMessage() {
+  let name = document.getElementById("name").value;
+  alert("Hello " + name);
+}
+function handleSubmit(event) {
+  event.preventDefault();
+
+  let name = document.getElementById("name").value;
+  alert("Hello " + name + ", your form is submitted!");
+}
+function handleSubmit(event) {
+  event.preventDefault();
+
+  let name = document.getElementById("name").value;
+
+  if (name === "") {
+    alert("Please enter your name");
+  } else {
+    alert("Form submitted successfully!");
+  }
+}
+</script>
+
+</body>
+</html>
